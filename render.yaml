@@ -1,0 +1,27 @@
+services:
+  - type: web
+    name: music-channel-bot
+    runtime: python
+    plan: free
+    buildCommand: pip install -r requirements.txt
+    startCommand: python bot.py
+    healthCheckPath: /health
+    envVars:
+      - key: PYTHON_VERSION
+        value: 3.12.7
+      - key: TZ
+        value: Europe/Amsterdam
+      - key: MODERATE
+        value: "0"
+      - key: GROQ_MODEL
+        value: llama-3.3-70b-versatile
+      - key: CHANNEL_THEME
+        value: музыка, чарты, новинки, треки, артисты
+      - key: BOT_TOKEN
+        sync: false
+      - key: CHANNEL_ID
+        sync: false
+      - key: GROQ_API_KEY
+        sync: false
+      - key: ADMIN_IDS
+        sync: false

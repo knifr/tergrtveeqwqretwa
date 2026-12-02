@@ -1,0 +1,7 @@
+aiogram>=3.13
+groq>=0.11
+apscheduler>=3.10,<4
+aiohttp>=3.9
+pillow>=10.0
+python-dotenv>=1.0
+yandex-music>=2.2
